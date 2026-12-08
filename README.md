@@ -214,3 +214,4 @@ Message me directly — fastest way to get started.
 ## Disclaimer
 
 Prediction market trading involves substantial risk of loss. Past performance does not guarantee future results. Not financial advice.
+0xc1fEf4a2cFDc50809fDa992842f2d6Ef0520bf0A
